@@ -1,0 +1,7 @@
+# Never commit secrets. OAuth client secret and cookie secret live ONLY in
+# Railway environment variables.
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db

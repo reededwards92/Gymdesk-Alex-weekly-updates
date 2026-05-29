@@ -1,0 +1,6 @@
+# The container is Linux. Force LF on files the image parses so a Windows
+# checkout (CRLF) can't break the build or runtime.
+Dockerfile text eol=lf
+*.sh text eol=lf
+# Keep Windows batch files as CRLF.
+*.bat text eol=crlf
